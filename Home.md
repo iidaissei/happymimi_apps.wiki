@@ -1,4 +1,7 @@
-ここでは、happymimi_appsの概要と各パッケージの説明を記載
+happymimi_apps各パッケージのドキュメントになります。
+
+## 概要
+happymimi_appsはhappymimi Gen2の
 
 ### happymimi_navigation
 
